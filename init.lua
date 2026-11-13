@@ -734,7 +734,16 @@ do
   --  See `:help lsp-config` for information about keys and how to configure
   ---@type table<string, vim.lsp.Config>
   local servers = {
-    -- clangd = {},
+    clangd = {
+      cmd = {
+        'clangd',
+        '--query-driver=/opt/devkitpro/devkitARM/bin/arm-none-eabi-*',
+      },
+      before_init = function(params)
+        -- Use standard LSP positionEncodings instead of clangd's old extension.
+        params.capabilities.offsetEncoding = nil
+      end,
+    },
     -- gopls = {},
     -- pyright = {},
     -- rust_analyzer = {},
