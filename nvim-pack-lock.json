@@ -10,6 +10,11 @@
       "src": "https://github.com/saghen/blink.cmp",
       "version": "1.0.0 - 2.0.0"
     },
+    "codecompanion.nvim": {
+      "rev": "c3b0ce282c6610a496fd726b3315cdbef1d50287",
+      "src": "https://github.com/olimorris/codecompanion.nvim",
+      "version": "20.0.0 - 21.0.0"
+    },
     "conform.nvim": {
       "rev": "016802de402556da54c36bd7359b441266b01cdd",
       "src": "https://github.com/stevearc/conform.nvim"
